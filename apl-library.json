@@ -1,0 +1,20 @@
+{
+  "name": "vllm_router",
+  "package": "vllm-router",
+  "version": "1.0.0",
+  "title": "مكتبة vllm_router — مكتبة vllm_router للغة APL للغة APL",
+  "description": "مكتبة vllm_router للغة APL. كلمات عربية للغة APL تلف حزمة vllm_router.",
+  "entry": "vllm_router_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vllm-router"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vllm_router"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vllm_router"
+}
