@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة vllm_router للغة APL
 
 مكتبة vllm_router للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `vllm_router`.
